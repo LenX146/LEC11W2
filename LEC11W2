@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int number;
+    setlocale(LC_ALL, "Russian");
+
+   
+    cout << "[ + ] Введите число: ";
+    cin >> number;
+
+    if (number <= 0) {
+        cout << "[ ! ] Пожалуйста, введите положительное число!" << endl;
+        return 1; 
+    }
+
+    cout << endl; 
+
+    while (number > 0) {
+        cout << "Отсчет:  " << number << endl;
+        number--; 
+    }
+
+    cout << endl << "[ + ] Старт!" << endl;
+
+    return 0;
+}
